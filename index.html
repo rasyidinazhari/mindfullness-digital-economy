@@ -1,0 +1,822 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Coding Camp Financial Literacy: Mindful Spending in a Digital Economy — Presentasi interaktif tentang pengelolaan keuangan di era digital."
+    />
+    <title>
+      Mindful Spending in a Digital Economy — Coding Camp Financial Literacy
+    </title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <!-- Animated Background -->
+    <div class="bg-animation">
+      <div class="bg-orb"></div>
+      <div class="bg-orb"></div>
+      <div class="bg-orb"></div>
+    </div>
+    <div class="bg-grid"></div>
+
+    <!-- Progress Bar -->
+    <div class="progress-bar" id="progressBar"></div>
+
+    <!-- Slide Counter -->
+    <div class="slide-counter">
+      <span class="current" id="currentSlide">1</span>
+      <span>/</span>
+      <span id="totalSlides">14</span>
+    </div>
+
+    <!-- Keyboard Hint -->
+    <div class="keyboard-hint">
+      <span class="kbd">←</span>
+      <span class="kbd">→</span>
+      <span>navigasi</span>
+      <span class="kbd">O</span>
+      <span>overview</span>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="nav-controls">
+      <button class="nav-btn" id="prevBtn" aria-label="Slide sebelumnya">
+        &#8592;
+      </button>
+      <button class="nav-btn" id="nextBtn" aria-label="Slide berikutnya">
+        &#8594;
+      </button>
+    </nav>
+
+    <!-- Slide Overview -->
+    <div class="slide-overview" id="slideOverview"></div>
+
+    <!-- ======================== PRESENTATION ======================== -->
+    <main class="presentation" id="presentation">
+      <!-- ===== SLIDE 1: Title ===== -->
+      <section class="slide active" data-slide="1">
+        <div class="slide-inner">
+          <div class="animate-in slide-tag">
+            💰 Coding Camp Financial Literacy
+          </div>
+          <h1 class="animate-in slide-title">
+            <span class="gradient-text">Mindful Spending</span><br />
+            in a Digital Economy
+          </h1>
+          <p class="animate-in slide-subtitle">
+            Belajar berteman dengan teknologi digital<br />tanpa membuat dompet
+            bocor.
+          </p>
+          <div class="animate-in" style="margin-top: 2rem">
+            <div class="grid-3" style="max-width: 500px">
+              <div class="stat-block glass-card">
+                <div class="stat-number purple" data-count="78">0</div>
+                <div class="stat-label">% Gen-Z pakai e-wallet</div>
+              </div>
+              <div class="stat-block glass-card">
+                <div class="stat-number cyan" data-count="213">0</div>
+                <div class="stat-label">% kenaikan QRIS YoY</div>
+              </div>
+              <div class="stat-block glass-card">
+                <div class="stat-number coral" data-count="40">0</div>
+                <div class="stat-label">% lebih boros digital</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===== SLIDE 2: Ice Breaking (Poll Only) ===== -->
+      <section class="slide" data-slide="2">
+        <div class="slide-inner">
+          <div class="animate-in slide-tag">🧊 Ice Breaking</div>
+          <h2 class="animate-in slide-title">
+            Mana yang <span class="gradient-coral">Bertahan Lebih Lama</span>?
+          </h2>
+          <p class="animate-in slide-subtitle" style="margin-bottom: 2rem">
+            Bayangkan kamu memegang Rp1.000.000 — pilih satu:
+          </p>
+          <div class="animate-in poll-container" id="pollContainer">
+            <button class="poll-btn" data-choice="cash" id="pollCash">
+              <span class="poll-emoji">💵</span>
+              <span class="poll-label">Uang Tunai</span>
+              <span class="poll-amount">Rp1.000.000</span>
+            </button>
+            <button class="poll-btn" data-choice="digital" id="pollDigital">
+              <span class="poll-emoji">📱</span>
+              <span class="poll-label">E-Wallet</span>
+              <span class="poll-amount">Rp1.000.000</span>
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===== SLIDE 3: Ice Breaking (Fakta) ===== -->
+      <section class="slide" data-slide="3">
+        <div class="slide-inner">
+          <div class="animate-in slide-tag">🧊 Ice Breaking</div>
+          <h2 class="animate-in slide-title">
+            Mana yang <span class="gradient-coral">Bertahan Lebih Lama</span>?
+          </h2>
+          <p class="animate-in slide-subtitle" style="margin-bottom: 2rem">
+            Bayangkan kamu memegang Rp1.000.000 — pilih satu:
+          </p>
+          <div class="animate-in poll-container">
+            <div
+              class="poll-btn selected"
+              style="cursor: default; pointer-events: none"
+            >
+              <span class="poll-emoji">💵</span>
+              <span class="poll-label">Uang Tunai</span>
+              <span class="poll-amount">Rp1.000.000</span>
+            </div>
+            <div
+              class="poll-btn selected"
+              style="cursor: default; pointer-events: none"
+            >
+              <span class="poll-emoji">📱</span>
+              <span class="poll-label">E-Wallet</span>
+              <span class="poll-amount">Rp1.000.000</span>
+            </div>
+          </div>
+          <div
+            class="animate-in poll-result visible"
+            style="opacity: 1; transform: translateY(0)"
+          >
+            <p>
+              <strong>Fakta:</strong> Uang digital cenderung
+              <strong>menguap jauh lebih cepat</strong> daripada uang fisik.
+              Ketika kamu tidak melihat dan merasakan uangmu secara fisik, otak
+              tidak mengirim sinyal "waspada" — dan pengeluaran pun mengalir
+              tanpa disadari.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===== SLIDE 4: Invisible Money ===== -->
+      <section class="slide" data-slide="4">
+        <div class="slide-inner">
+          <div class="animate-in slide-tag">👻 Fenomena</div>
+          <h2 class="animate-in slide-title">
+            <span class="gradient-text">Invisible Money</span>
+          </h2>
+          <p class="animate-in slide-description" style="margin-bottom: 2rem">
+            Uang yang keluar dari rekening tanpa kita benar-benar
+            <em>merasakan</em> proses kehilangannya. Teknologi membuat
+            pembayaran menjadi <strong>terlalu gampang</strong>.
+          </p>
+          <div class="animate-in grid-3" style="max-width: 800px">
+            <div class="glass-card feature-card">
+              <span class="icon">📲</span>
+              <h3>Pindai QRIS</h3>
+              <p>
+                Scan, bayar, selesai. Tidak ada proses menghitung lembaran uang.
+              </p>
+            </div>
+            <div class="glass-card feature-card">
+              <span class="icon">💳</span>
+              <h3>1-Tap Checkout</h3>
+              <p>NFC & auto-fill — satu ketukan, transaksi terjadi.</p>
+            </div>
+            <div class="glass-card feature-card">
+              <span class="icon">🔄</span>
+              <h3>Auto-Renew</h3>
+              <p>
+                Netflix, Spotify, Cloud — uang bocor rutin tiap bulan tanpa
+                sadar.
+              </p>
+            </div>
+          </div>
+          <div
+            class="animate-in grid-2"
+            style="margin-top: 1.5rem; max-width: 550px"
+          >
+            <div class="glass-card feature-card">
+              <span class="icon">🛵</span>
+              <h3>Food Delivery</h3>
+              <p>Ongkir + service fee menumpuk diam-diam di setiap pesanan.</p>
+            </div>
+            <div class="glass-card feature-card">
+              <span class="icon">👛</span>
+              <h3>Multi E-Wallet</h3>
+              <p>
+                DANA, ShopeePay, OVO, GoPay — saldo terpecah, sense of value
+                hilang.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===== SLIDE 4: Mental Model ===== -->
+      <section class="slide" data-slide="5">
+        <div class="slide-inner">
+          <div class="animate-in slide-tag">🧠 Psikologi</div>
+          <h2 class="animate-in slide-title">
+            Mengapa Ini Terjadi?<br /><span class="gradient-text"
+              >Model Mental Kita</span
+            >
+          </h2>
+          <p class="animate-in slide-description" style="margin-bottom: 2rem">
+            Model mental adalah proses berpikir seseorang mengenai bagaimana
+            sesuatu bekerja. Model ini membentuk cara kita berpikir,
+            berperilaku, dan menciptakan <em>mental block</em>.
+          </p>
+          <div class="animate-in vs-container">
+            <div class="vs-side glass-card">
+              <span class="vs-icon">🧒</span>
+              <div class="vs-title">Anak TK</div>
+              <div class="vs-desc">
+                Memilih apel daripada koin logam — karena model mental mereka
+                hanya memahami benda yang bisa
+                <strong>dilihat dan dipegang</strong> secara fisik. (Teori
+                Piaget)
+              </div>
+            </div>
+            <div class="vs-divider">≈</div>
+            <div class="vs-side glass-card accent">
+              <span class="vs-icon">👤</span>
+              <div class="vs-title">Otak Dewasa + Cashless</div>
+              <div class="vs-desc">
+                Saat pakai digital payment, otak primitif kita mengalami
+                <strong>kemunduran model mental</strong>. Kita tidak melihat
+                tumpukan uang berkurang — otak tidak menangkap sinyal ancaman.
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===== SLIDE 5: Pain of Paying ===== -->
+      <section class="slide" data-slide="6">
+        <div class="slide-inner">
+          <div class="animate-in slide-tag">💔 Behavioral Economics</div>
+          <h2 class="animate-in slide-title">
+            The <span class="gradient-coral">Pain of Paying</span> Disappears
+          </h2>
+          <p class="animate-in slide-description" style="margin-bottom: 2rem">
+            Otak merespons transaksi tunai dan digital secara
+            <strong>bertolak belakang</strong>.
+          </p>
+          <div class="animate-in brain-comparison">
+            <div class="brain-side glass-card coral">
+              <span class="brain-icon">💵</span>
+              <h3>Tunai</h3>
+              <div class="pain-bar pain-high">
+                <div class="fill" style="--fill-width: 85%"></div>
+              </div>
+              <div class="brain-desc">
+                Ada <strong>beban psikologis nyata</strong> saat menyerahkan
+                lembaran uang. Kamu merasakan kehilangan secara fisik.
+              </div>
+            </div>
+            <div class="brain-side glass-card cyan">
+              <span class="brain-icon">📱</span>
+              <h3>Digital</h3>
+              <div class="pain-bar pain-low">
+                <div class="fill" style="--fill-width: 15%"></div>
+              </div>
+              <div class="brain-desc">
+                Tap screen — uang berpindah tanpa ada
+                <strong>rasa kehilangan</strong> fisik. Rasa sakit membayar
+                dihilangkan teknologi.
+              </div>
+            </div>
+          </div>
+          <div class="animate-in verdict-box" style="margin-top: 2rem">
+            <p>
+              📊 Riset membuktikan: manusia mengeluarkan
+              <strong style="color: var(--coral-400); font-size: 1.4rem"
+                >20–40% lebih banyak</strong
+              >
+              uang saat memakai metode pembayaran digital.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===== SLIDE 6: 4 Jebakan + Lifestyle Inflation ===== -->
+      <section class="slide" data-slide="7">
+        <div class="slide-inner">
+          <div class="animate-in slide-tag">🪤 Jebakan Psikologis</div>
+          <h2 class="animate-in slide-title">
+            <span class="gradient-coral">4 Jebakan Utama</span> + Lifestyle
+            Inflation
+          </h2>
+          <div class="animate-in grid-4" style="margin-bottom: 1.5rem">
+            <div class="glass-card feature-card coral">
+              <span class="icon">😱</span>
+              <h3>FOMO</h3>
+              <p>
+                Media sosial mendikte pembelian. Flash sale, tren influencer —
+                keputusan beli jadi EMOSIONAL.
+              </p>
+            </div>
+            <div class="glass-card feature-card accent">
+              <span class="icon">⏰</span>
+              <h3>Loss Aversion</h3>
+              <p>
+                "Sisa 5 Menit!" — otak panik, beli hanya untuk MENGHINDARI
+                PENYESALAN, bukan butuh.
+              </p>
+            </div>
+            <div class="glass-card feature-card cyan">
+              <span class="icon">🪙</span>
+              <h3>Micro Transactions</h3>
+              <p>
+                Kopi harian, ongkir, item game — kecil-kecil tapi TOTAL
+                IMPACT-nya besar dalam sebulan.
+              </p>
+            </div>
+            <div class="glass-card feature-card green">
+              <span class="icon">🔁</span>
+              <h3>Subscription Trap</h3>
+              <p>
+                Uang bocor rutin karena MALAS membatalkan. Default mode =
+                pasrah.
+              </p>
+            </div>
+          </div>
+          <div
+            class="animate-in glass-card"
+            style="max-width: 700px; width: 100%"
+          >
+            <h3
+              style="text-align: center; margin-bottom: 1rem; font-size: 1rem"
+            >
+              📈 Lifestyle Inflation — Gaji Naik, Saving Tetap 0%
+            </h3>
+            <div class="inflation-visual" style="max-width: 100%; padding: 0">
+              <div class="inflation-bar-group">
+                <div class="inflation-bar-label">
+                  <span>Penghasilan</span
+                  ><span style="color: var(--green-400)">+20%</span>
+                </div>
+                <div class="inflation-bar">
+                  <div class="bar-fill income" style="--bar-width: 90%"></div>
+                </div>
+              </div>
+              <div class="inflation-bar-group">
+                <div class="inflation-bar-label">
+                  <span>Pengeluaran (upgrade semua!)</span
+                  ><span style="color: var(--coral-400)">+20%</span>
+                </div>
+                <div class="inflation-bar">
+                  <div class="bar-fill expense" style="--bar-width: 88%"></div>
+                </div>
+              </div>
+              <div class="inflation-bar-group">
+                <div class="inflation-bar-label">
+                  <span>Saving Rate</span
+                  ><span style="color: var(--purple-400)">~2%</span>
+                </div>
+                <div class="inflation-bar">
+                  <div class="bar-fill saving" style="--bar-width: 5%"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===== SLIDE 7: Dark Patterns (NEW) ===== -->
+      <section class="slide" data-slide="8">
+        <div class="slide-inner">
+          <div class="animate-in slide-tag">🕳️ Dark Patterns</div>
+          <h2 class="animate-in slide-title">
+            Gamifikasi & <span class="gradient-coral">Manipulasi UI</span>
+          </h2>
+          <p class="animate-in slide-description" style="margin-bottom: 2rem">
+            Aplikasi sengaja di-design untuk membuat kamu terus mengeluarkan
+            uang. Kenali taktiknya:
+          </p>
+          <div class="animate-in dark-pattern-grid">
+            <div class="glass-card dark-pattern-card coral">
+              <div class="mock-ui">
+                ⚡ FLASH SALE BERAKHIR DALAM<br />
+                <span class="countdown" id="fakeCountdown">00:04:59</span><br />
+                <span class="fake-btn">BELI SEKARANG!</span>
+              </div>
+              <h4>Countdown Palsu</h4>
+              <p>
+                Timer habis — besok muncul lagi. Urgency buatan untuk panik
+                beli.
+              </p>
+            </div>
+            <div class="glass-card dark-pattern-card accent">
+              <div class="mock-ui">
+                🔔 Notifikasi<br />
+                "Kamu MELEWATKAN promo<br />eksklusif khusus untukmu!"
+              </div>
+              <h4>Push Notif Manipulatif</h4>
+              <p>
+                Bahasa personal + exclusivity palsu. Bikin merasa rugi kalau
+                tidak buka.
+              </p>
+            </div>
+            <div class="glass-card dark-pattern-card cyan">
+              <div class="mock-ui">
+                🔥 Login Streak: 7 hari!<br />
+                Top-up untuk klaim hadiah<br />
+                <span class="fake-btn" style="background: var(--cyan-500)"
+                  >TOP UP</span
+                >
+              </div>
+              <h4>Streak & Rewards</h4>
+              <p>Gamifikasi kecanduan top-up. Streak putus = dopamine drop.</p>
+            </div>
+            <div class="glass-card dark-pattern-card green">
+              <div class="mock-ui">
+                ☑️ Aktifkan Paylater<br />
+                <small style="opacity: 0.5">[ ] Jangan aktifkan</small><br />
+                <span class="fake-btn" style="background: var(--green-500)"
+                  >LANJUTKAN</span
+                >
+              </div>
+              <h4>Default Opt-In</h4>
+              <p>
+                Fitur utang diaktifkan otomatis. Kamu harus sengaja opt-out —
+                kebanyakan tidak sadar.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===== SLIDE 8: Refleksi ===== -->
+      <section class="slide" data-slide="9">
+        <div class="slide-inner">
+          <div class="animate-in slide-tag">🪞 Refleksi</div>
+          <h2 class="animate-in slide-title">
+            Tanya pada <span class="gradient-text">Diri Sendiri</span>
+          </h2>
+          <p class="animate-in slide-subtitle" style="margin-bottom: 2rem">
+            Beri jeda sejenak. Jawab dalam hati:
+          </p>
+          <div class="animate-in question-list">
+            <div class="glass-card question-item">
+              <span class="question-number">01</span>
+              <div class="question-text">
+                Berapa banyak aplikasi <strong>E-Wallet</strong> yang aktif di
+                HP-mu saat ini?
+              </div>
+            </div>
+            <div class="glass-card question-item">
+              <span class="question-number">02</span>
+              <div class="question-text">
+                Berapa banyak layanan <strong>subscription</strong> yang kamu
+                bayar diam-diam setiap bulan?
+              </div>
+            </div>
+            <div class="glass-card question-item">
+              <span class="question-number">03</span>
+              <div class="question-text">
+                Kapan terakhir kali kamu benar-benar
+                <strong>mengaudit</strong> dan mengecek semua pengeluaran itu?
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===== SLIDE 9: Tech as Friend ===== -->
+      <section class="slide" data-slide="10">
+        <div class="slide-inner">
+          <div class="animate-in slide-tag">🤝 Peluang</div>
+          <h2 class="animate-in slide-title">
+            Mengubah Teknologi<br />Menjadi
+            <span class="gradient-green">Teman</span>
+          </h2>
+          <p class="animate-in slide-description" style="margin-bottom: 2rem">
+            Ekonomi digital bukan musuh. Teknologi yang sama yang membuat kita
+            boros bisa <strong>dibalikkan fungsinya</strong>:
+          </p>
+          <div class="animate-in grid-4" style="max-width: 800px">
+            <div class="glass-card feature-card green">
+              <span class="icon">📊</span>
+              <h3>Pantau Real-Time</h3>
+              <p>
+                Lacak setiap pengeluaran langsung dari app — tidak ada yang
+                lolos.
+              </p>
+            </div>
+            <div class="glass-card feature-card accent">
+              <span class="icon">🔔</span>
+              <h3>Alert & Reminder</h3>
+              z
+              <p>
+                Pasang batas pengeluaran harian/mingguan. Dapat notifikasi kalau
+                hampir limit.
+              </p>
+            </div>
+            <div class="glass-card feature-card cyan">
+              <span class="icon">🤖</span>
+              <h3>Auto-Save</h3>
+              <p>
+                Otomatisasi tabungan — potong saldo otomatis di awal bulan
+                sebelum sempat dipakai.
+              </p>
+            </div>
+            <div class="glass-card feature-card coral">
+              <span class="icon">📈</span>
+              <h3>Kebiasaan Baru</h3>
+              <p>
+                Bangun habit finansial sehat lewat tracking & visualization data
+                pengeluaran.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===== SLIDE 10: E-Wallet Rules + Tools ===== -->
+      <section class="slide" data-slide="11">
+        <div class="slide-inner">
+          <div class="animate-in slide-tag">📱 Solusi Praktis 1</div>
+          <h2 class="animate-in slide-title">
+            Aturan Berteman<br />dengan
+            <span class="gradient-text">E-Wallet</span>
+          </h2>
+          <div class="animate-in grid-2" style="margin-bottom: 1.5rem">
+            <div style="display: flex; flex-direction: column; gap: 1rem">
+              <div class="glass-card feature-card accent" style="flex: 1">
+                <span class="icon">🎯</span>
+                <h3>Batasi Platform</h3>
+                <p>
+                  Gunakan 1-2 saja. Rp200.000 × 4 dompet terasa kecil — gabung
+                  jadi Rp800.000 terasa besar.
+                </p>
+              </div>
+              <div class="glass-card feature-card cyan" style="flex: 1">
+                <span class="icon">📝</span>
+                <h3>Wajib Lacak</h3>
+                <p>
+                  Catat SETIAP pengeluaran tanpa terkecuali. Yang tidak di-track
+                  = bocor.
+                </p>
+              </div>
+            </div>
+            <div>
+              <div
+                class="budget-visual"
+                style="flex-direction: column; max-width: 100%; gap: 1rem"
+              >
+                <div class="donut-chart"></div>
+                <div class="budget-legend">
+                  <div class="legend-item">
+                    <div class="legend-dot needs"></div>
+                    <div class="legend-info">
+                      <h4>50% — Kebutuhan</h4>
+                      <p>Makanan, transport, kos</p>
+                    </div>
+                  </div>
+                  <div class="legend-item">
+                    <div class="legend-dot wants"></div>
+                    <div class="legend-info">
+                      <h4>30% — Keinginan</h4>
+                      <p>Hobi, hiburan, kopi kekinian</p>
+                    </div>
+                  </div>
+                  <div class="legend-item">
+                    <div class="legend-dot save"></div>
+                    <div class="legend-info">
+                      <h4>20% — Tabungan</h4>
+                      <p>Investasi, dana darurat</p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="animate-in">
+            <h3
+              style="
+                text-align: center;
+                margin-bottom: 1rem;
+                font-size: 1rem;
+                color: var(--white-70);
+              "
+            >
+              🔧 Tools Rekomendasi
+            </h3>
+            <div class="tools-grid">
+              <div class="glass-card tool-item">
+                <span class="tool-icon">📒</span>
+                <h4>Money Manager</h4>
+                <p>Catat keuangan harian</p>
+              </div>
+              <div class="glass-card tool-item">
+                <span class="tool-icon">📊</span>
+                <h4>Finansialku</h4>
+                <p>Perencanaan keuangan ID</p>
+              </div>
+              <div class="glass-card tool-item">
+                <span class="tool-icon">🌱</span>
+                <h4>Bibit / Bareksa</h4>
+                <p>Investasi micro mulai 10rb</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===== SLIDE 11: Paylater Rules + Calculator ===== -->
+      <section class="slide" data-slide="12">
+        <div class="slide-inner">
+          <div class="animate-in slide-tag">⚠️ Solusi Praktis 2</div>
+          <h2 class="animate-in slide-title">
+            Menjinakkan Fitur <span class="gradient-coral">Paylater</span>
+          </h2>
+          <div class="animate-in grid-2" style="align-items: start">
+            <div>
+              <p
+                class="slide-description"
+                style="
+                  text-align: left;
+                  margin-bottom: 1.5rem;
+                  font-size: 0.95rem;
+                "
+              >
+                Paylater tidak selalu buruk. Tapi tanpa kesadaran penuh,
+                kemudahan ini berbalik <strong>mencekik</strong>.
+              </p>
+              <div class="rule-cards">
+                <div class="glass-card rule-card">
+                  <div class="rule-number">1</div>
+                  <div class="rule-content">
+                    <h4>Kebutuhan atau Keinginan?</h4>
+                    <p>
+                      Jujur pada diri sendiri — apakah ini benar-benar perlu?
+                    </p>
+                  </div>
+                </div>
+                <div class="glass-card rule-card">
+                  <div class="rule-number">2</div>
+                  <div class="rule-content">
+                    <h4>Cicilan &lt; 15% income?</h4>
+                    <p>
+                      Total cicilan bulanan harus di bawah 10-15% pendapatan
+                      bersih.
+                    </p>
+                  </div>
+                </div>
+                <div class="glass-card rule-card">
+                  <div class="rule-number">3</div>
+                  <div class="rule-content">
+                    <h4>Punya Dana Darurat?</h4>
+                    <p>Sudah ada bantalan 3-6 bulan pengeluaran yang aman?</p>
+                  </div>
+                </div>
+              </div>
+              <div class="verdict-box" style="margin-top: 1rem">
+                <p>
+                  Ada satu saja jawaban
+                  <strong style="color: var(--coral-400)">"TIDAK"</strong>? →
+                  <strong>TUNDA PEMBELIAN!</strong>
+                </p>
+              </div>
+            </div>
+            <div>
+              <div class="glass-card calculator-card accent">
+                <div class="calc-title">🧮 Kalkulator Dana Darurat</div>
+                <div class="calc-input-group">
+                  <label class="calc-label" for="monthlyExpense"
+                    >Pengeluaran bulanan (Rp)</label
+                  >
+                  <input
+                    class="calc-input"
+                    type="text"
+                    id="monthlyExpense"
+                    value="3.000.000"
+                    inputmode="numeric"
+                  />
+                </div>
+                <div class="calc-input-group">
+                  <label class="calc-label" for="monthsSlider"
+                    >Jumlah bulan cadangan:
+                    <strong id="monthsValue">3</strong></label
+                  >
+                  <input
+                    class="calc-slider"
+                    type="range"
+                    id="monthsSlider"
+                    min="3"
+                    max="12"
+                    value="3"
+                    step="1"
+                  />
+                </div>
+                <div class="calc-result">
+                  <div class="calc-result-label">Target Dana Darurat</div>
+                  <div class="calc-result-value" id="emergencyResult">
+                    Rp 9.000.000
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===== SLIDE 12: 30-Day Challenge (NEW) ===== -->
+      <section class="slide" data-slide="13">
+        <div class="slide-inner">
+          <div class="animate-in slide-tag">🏆 Tantangan</div>
+          <h2 class="animate-in slide-title">
+            <span class="gradient-green">30-Day</span> Mindful Money Challenge
+          </h2>
+          <p class="animate-in slide-subtitle" style="margin-bottom: 2rem">
+            4 minggu, 4 langkah konkret. Mulai dari yang paling mudah:
+          </p>
+          <div class="animate-in timeline">
+            <div class="timeline-item">
+              <div class="timeline-dot"></div>
+              <div class="timeline-content">
+                <h4>Minggu 1 — Audit Total 🔍</h4>
+                <p>
+                  Buka semua e-wallet & rekening bank. Catat semua subscription
+                  aktif. Screenshot saldo. Ketahui posisimu sekarang.
+                </p>
+              </div>
+            </div>
+            <div class="timeline-item">
+              <div class="timeline-dot"></div>
+              <div class="timeline-content">
+                <h4>Minggu 2 — Pangkas & Fokus ✂️</h4>
+                <p>
+                  Uninstall e-wallet berlebih (sisakan 1-2). Batalkan
+                  subscription yang tidak pernah dipakai dalam 30 hari terakhir.
+                </p>
+              </div>
+            </div>
+            <div class="timeline-item">
+              <div class="timeline-dot"></div>
+              <div class="timeline-content">
+                <h4>Minggu 3 — Aturan 24 Jam ⏳</h4>
+                <p>
+                  Sebelum checkout apapun di atas Rp100.000 — tunggu 24 jam.
+                  Kalau besok masih mau, baru beli. Impulsive spending drop
+                  drastis.
+                </p>
+              </div>
+            </div>
+            <div class="timeline-item">
+              <div class="timeline-dot"></div>
+              <div class="timeline-content">
+                <h4>Minggu 4 — Auto-Pilot Tabungan 🚀</h4>
+                <p>
+                  Setup auto-transfer 20% gaji ke rekening tabungan di tanggal
+                  1. Bayar dirimu sendiri dulu, baru sisanya untuk hidup.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===== SLIDE 13: Key Takeaway ===== -->
+      <section class="slide" data-slide="14">
+        <div class="slide-inner">
+          <div class="animate-in slide-tag">🎯 Key Takeaway</div>
+          <h2 class="animate-in slide-title">
+            <span class="gradient-text">Mindful</span>, Bukan Anti-Digital
+          </h2>
+          <div class="animate-in closing-quote">
+            The digital economy is not the problem. The opportunity is learning
+            to be <strong style="color: var(--cyan-400)">mindful</strong> in
+            managing money.
+          </div>
+          <p class="animate-in slide-description" style="margin-top: 1.5rem">
+            Ekonomi digital tidak akan melambat. Sistem pembayaran akan semakin
+            <em>frictionless</em>. Senjata terbaik kita bukan menghentikan
+            teknologi — melainkan <strong>melatih kesadaran</strong> agar kita
+            yang mengendalikan uang, bukan uang digital yang mengendalikan hidup
+            kita.
+          </p>
+          <div
+            class="animate-in grid-3"
+            style="margin-top: 2rem; max-width: 650px"
+          >
+            <div class="glass-card stat-block green">
+              <div style="font-size: 2rem; margin-bottom: 0.5rem">🧠</div>
+              <div class="stat-label">Kenali Jebakannya</div>
+            </div>
+            <div class="glass-card stat-block accent">
+              <div style="font-size: 2rem; margin-bottom: 0.5rem">📋</div>
+              <div class="stat-label">Buat Aturan</div>
+            </div>
+            <div class="glass-card stat-block cyan">
+              <div style="font-size: 2rem; margin-bottom: 0.5rem">🚀</div>
+              <div class="stat-label">Ambil Kendali</div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
